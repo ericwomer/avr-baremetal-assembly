@@ -1,35 +1,40 @@
-# Bare Metal AVR Programming Project
+# Bare Metal AVR Assembly Programming Project
+##### using the avra assembler 
 
 (Arduino Uno R3)
 
-## Configure/Build/Push (upload/burn)
-
-#### Confgure
-
-```bash
-  meson setup --cross-files profiles/atmega328p.ini build
-```
-
-#### Compile the elf binary
-
-```bash
-  meson compile -C build
-```
+## Compile/Push/Clear/Clean/Realclean
 
 #### Generate Intel Hex File
 
 ```bash
-  meson compile -C build hex
+  make
 ```
 
 #### Push (upload/burn) To The Device
 
 ```bash
-  meson compile -C build push
+  make push
+```
+
+#### Clear (upload/burn) Any Previous Program On The Device
+
+```bash
+  make clear 
+```
+
+#### Clean The Build Files 
+
+```bash
+  make clean
+```
+
+#### Realclean Delete The Build Folder
+
+```bash
+  make clean
 ```
 
 Project Code. [^1]  
-Meson Build System. [^2]  
 
-[^1]: Code was taken from [Low Level](https://www.youtube.com/watch?v=5HgQkHzQc3o) on youtube  
-[^2]: Elements were taken from [jpakkane/mesonarduino](https://github.com/jpakkane/mesonarduino/tree/master) as a template  
+[^1]: Code was taken from [Assembly program Arduino on Linux with AVRA](https://www.hackster.io/patrick-fitzgerald2/assembly-program-arduino-on-linux-with-avra-2ee3a6)  

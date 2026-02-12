@@ -3,3 +3,6 @@ build*/
 
 .cache/
 .vscode/
+
+*.hex
+*.obj
